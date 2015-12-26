@@ -8,7 +8,9 @@ The following are ways of communication within the game:
 
 -Chat
 
--Users should have the ability to add another player as a friend in the game
+
+
+-Users should have the ability to add another player as a friend in the game. (Or **Connect**)
 
 -Need to find a way to have real life friends join the same team. (Prevent Ghosting)
 
