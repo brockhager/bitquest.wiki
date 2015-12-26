@@ -6,5 +6,6 @@ More details can be found on this site [www.callbrock.net/bitquest/](http://www.
 
 The game starts on the landing page which is a [pre-game options screen](Pre-Game-Options-Screen). It lets you enter a user name and select from a variety of options. Once you have everything entered the player will hit the PLAY button. That will enter the player into the game server. 
 
+If a user wants to connect with another user and send them a message, they should follow the guide on the [communication] (communication) page. 
 
 
