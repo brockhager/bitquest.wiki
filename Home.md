@@ -4,7 +4,7 @@ Here we will explain how the game works and what all the different parts are.
 
 More details can be found on this site [www.callbrock.net/bitquest/](http://www.callbrock.net/bitquest/)
 
-There is also diagrams on the site listed above.
+(There is also diagrams on the site listed above.)
 
 The game starts on the landing page which is a [pre-game options screen](Pre-Game-Options-Screen). It lets you enter a user name and select from a variety of options. Once you have everything entered the player will hit the PLAY button. That will enter the player into the game server. 
 
