@@ -20,4 +20,20 @@ There is a larger document stored on Google Docs that has more details around th
 `0.01	        0.00002188	10`
 `0.001	        0.00000219	1`
 `0.000004571	0.00000001	0.00456621`
-
+`<table style="width:100%">`
+`  <tr>`
+    `<th>Firstname</th>`
+    `<th>Lastname</th> `
+    `<th>Points</th>`
+  `</tr>`
+  `<tr>`
+    `<td>Jill</td>`
+    `<td>Smith</td> `
+    `<td>50</td>`
+  `</tr>`
+  `<tr>`
+    `<td>Eve</td>`
+    `<td>Jackson</td> `
+    `<td>94</td>`
+  `</tr>`
+`</table>`
