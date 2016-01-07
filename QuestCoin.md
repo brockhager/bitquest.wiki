@@ -10,9 +10,7 @@ QST coin - or just QST (pronounced Quest) - is **built within Counterparty** - w
 There is a larger document stored on Google Docs that has more details around the currency and the **"Economy of BitQuest"** that provides a lot more details on what QST will be used for within the game.  The document can be obtained by talking with Brock. 
 
 **Exchange Rates**
-USD	457		228
-BTC	1		0.5
-QST	457,000		228,000
+USD	BTC      QST
 
 
 457	1	457,000
